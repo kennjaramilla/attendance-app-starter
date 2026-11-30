@@ -3,7 +3,7 @@
 # and remove the leading "#".
 #
 # *                      @your-github-username
-# docs/constitution.md   @ministry-lead-username
+# docs/constitution.md   @mict-lead-username
 # docs/data-inventory.md @dpo-username
-# .github/               @ministry-lead-username
-# package.json           @ministry-lead-username
+# .github/               @mict-lead-username
+# package.json           @mict-lead-username

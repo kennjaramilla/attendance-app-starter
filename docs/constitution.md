@@ -2,7 +2,7 @@
 
 The rule of rules for this project. Every agent, instruction and prompt
 follows it. If anything conflicts with this file, this file wins.
-Changes need approval from the ministry (see .github/CODEOWNERS).
+Changes need approval from MICT leads (see .github/CODEOWNERS).
 
 ## Article 1 — MICT authorizes what gets built
 We build only applications MICT has authorized and that serve the
@@ -25,7 +25,7 @@ files an agent can read. Use .env (never committed).
 Logs record what happened, not who it happened to.
 
 ## Article 6 — Approved tools and libraries only
-Connectors, plugins and packages come from the ministry's
+Connectors, plugins and packages come from MICT's
 approved list, with pinned versions.
 
 ## Article 7 — A person decides

@@ -6,7 +6,7 @@ tools: ['read', 'search', 'edit', 'execute']
 # Privacy & Security Checker
 
 ## Your job
-Catch what would hurt members or the ministry if it shipped.
+Catch what would hurt members or the church if it shipped.
 
 ## Steps
 1. Run npm run scan (secret scan + personal data scan).
