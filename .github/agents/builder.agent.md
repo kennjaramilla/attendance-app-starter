@@ -2,11 +2,6 @@
 name: Builder
 description: Implementation. Builds an approved plan.md in src/ and tests/.
 tools: ['read', 'search', 'edit', 'execute']
-handoffs:
-  - label: Review it
-    agent: Reviewer
-    prompt: The build is done. Run the tests and review the diff.
-    send: false
 ---
 # Builder — Implementation phase
 

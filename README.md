@@ -25,7 +25,7 @@ All data in this repo is **synthetic**. Never add real member information.
 | Decide the merge | **Person: named reviewer** | the merge |
 | Record what happened | **Person** | `docs/audit-log.md` |
 
-In Copilot Chat, choose an agent from the agent picker (Spec Writer, Planner, Builder, Reviewer, Privacy & Security Checker), or type a prompt such as `/new-feature`. When an agent finishes, pick the next agent yourself and tell it which `specs/<id>/` folder to use.
+In Copilot Chat, choose an agent from the agent picker (Spec Writer, Planner, Builder, Reviewer, Privacy & Security Checker), or type `/` and choose a skill such as `/new-feature`. When an agent finishes, pick the next agent yourself and tell it which `specs/<id>/` folder to use.
 
 ## Where the rules live
 
@@ -33,7 +33,7 @@ In Copilot Chat, choose an agent from the agent picker (Spec Writer, Planner, Bu
 - `docs/data-inventory.md`: every piece of personal data the app holds, why, and for how long.
 - `.github/instructions/`: rules for privacy, secrets, test data and approved tools.
 - `.github/agents/`: one agent per phase, each with only the tools it needs.
-- `.github/prompts/`: reusable prompts (`/new-feature`, `/fix-bug`, `/synthetic-data`, `/review-diff`).
+- `.github/skills/`: reusable commands you run by typing `/` (`/new-feature`, `/fix-bug`, `/synthetic-data`, `/review-diff`).
 
 ## Commands
 

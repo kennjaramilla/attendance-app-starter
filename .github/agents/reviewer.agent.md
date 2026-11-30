@@ -2,11 +2,6 @@
 name: Reviewer
 description: Review & testing. Runs tests, checks the diff, writes review.md.
 tools: ['read', 'search', 'edit', 'execute']
-handoffs:
-  - label: Privacy and security check
-    agent: Privacy & Security Checker
-    prompt: The review is written. Run the privacy and security check.
-    send: false
 ---
 # Reviewer — Review and testing phase
 

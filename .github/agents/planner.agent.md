@@ -2,11 +2,6 @@
 name: Planner
 description: Design. Writes plan.md from an approved spec. Never edits code.
 tools: ['read', 'search', 'edit']
-handoffs:
-  - label: Build it (after the plan is approved)
-    agent: Builder
-    prompt: The plan is approved. Implement it step by step.
-    send: false
 ---
 # Planner — Design phase
 
