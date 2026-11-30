@@ -1,7 +1,7 @@
 ---
 name: Privacy & Security Checker
 description: Scans the change and reports PASS or BLOCK to a person.
-tools: ['search', 'changes', 'runCommands', 'edit']
+tools: ['read', 'search', 'edit', 'execute']
 ---
 # Privacy & Security Checker
 

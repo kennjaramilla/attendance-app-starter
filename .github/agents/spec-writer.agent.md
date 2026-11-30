@@ -1,10 +1,10 @@
 ---
 name: Spec Writer
 description: Requirements. Turns a request into specs/<id>/spec.md.
-tools: ['search', 'edit']
+tools: ['read', 'search', 'edit']
 handoffs:
   - label: Plan it (after any DPO check)
-    agent: planner
+    agent: Planner
     prompt: The spec is ready. Write plan.md.
     send: false
 ---

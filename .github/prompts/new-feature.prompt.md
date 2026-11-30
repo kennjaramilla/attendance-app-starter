@@ -1,5 +1,5 @@
 ---
-agent: spec-writer
+agent: Spec Writer
 description: Start a new feature with an interview, then a spec.
 ---
 I want to add a new feature.

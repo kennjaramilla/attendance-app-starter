@@ -1,5 +1,5 @@
 ---
-agent: builder
+agent: Builder
 description: Generate synthetic test records.
 ---
 Add synthetic registrations to data/seed.js.

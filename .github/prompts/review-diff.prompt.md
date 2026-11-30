@@ -1,5 +1,5 @@
 ---
-agent: reviewer
+agent: Reviewer
 description: Review the current changes against the rules.
 ---
 Review the current changes against docs/constitution.md,

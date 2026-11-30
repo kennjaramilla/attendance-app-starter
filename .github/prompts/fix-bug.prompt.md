@@ -1,5 +1,5 @@
 ---
-agent: builder
+agent: Builder
 description: Fix a bug the safe way.
 ---
 Fix the bug described in the bug.md I name.
