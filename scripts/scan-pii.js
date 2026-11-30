@@ -1,8 +1,9 @@
-// Fails if a mobile number or email appears in code, tests or logs. Synthetic data lives only in data/seed.js.
+// Fails if a mobile number or email appears outside data/seed.js (the only place for synthetic records).
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const ROOTS = ['src', 'tests', 'scripts'];
+const ROOTS = ['src', 'tests', 'scripts', 'data'];
+const ALLOWED = [join('scripts', 'scan-pii.js'), join('data', 'seed.js')];
 const PATTERNS = [
   { name: 'PH mobile number', re: /\b09\d{9}\b/ },
   { name: 'email address', re: /[\w.+-]+@[\w-]+\.[\w.]+/ }
@@ -19,7 +20,7 @@ ROOTS.forEach(r => { try { walk(r); } catch {} });
 
 let found = 0;
 for (const file of files) {
-  if (file === join('scripts', 'scan-pii.js')) continue;
+  if (ALLOWED.includes(file)) continue;
   readFileSync(file, 'utf8').split('\n').forEach((line, i) => {
     for (const { name, re } of PATTERNS) {
       if (re.test(line)) { console.log(`${file}:${i + 1}  ${name}`); found++; }
