@@ -1,0 +1,51 @@
+# Attendance App (training starter)
+
+A small, **fictional** app for church event registration and attendance, set up for safe AI-assisted (agentic) development. It is the hands-on project for the training *AI-Assisted SDLC: Agentic Development with Privacy by Design*.
+
+All data in this repo is **synthetic**. Never add real member information.
+
+## Start here
+
+1. Click **Use this template** → **Create a new repository** to get your own copy.
+2. Open your copy in VS Code with GitHub Copilot (turn model training off in your Copilot settings).
+3. Run the tests: `npm test`
+4. Pick a feature with your partner, and take it through the phases below.
+
+## The phases, and who decides
+
+| Step | Who | Output |
+| --- | --- | --- |
+| Write the spec | Spec Writer agent (`/new-feature`) | `specs/<id>/spec.md` |
+| New personal data? | **Person: DPO** (only if the spec adds a field) | sign-off in the spec |
+| Plan the build | Planner agent | `specs/<id>/plan.md` |
+| Approve the plan | **Person: project lead** | status line in the plan |
+| Build with fake data | Builder agent | code and tests |
+| Test and review | Reviewer agent (`/review-diff`) | `specs/<id>/review.md` |
+| Scan for secrets and personal data | Privacy & Security Checker agent | `specs/<id>/privacy-check.md` |
+| Decide the merge | **Person: named reviewer** | the merge |
+| Record what happened | **Person** | `docs/audit-log.md` |
+
+Choose an agent from the Copilot Chat agent picker, or type a prompt such as `/new-feature`.
+
+## Where the rules live
+
+- `docs/constitution.md`: the rule of rules. If anything conflicts with it, it wins.
+- `docs/data-inventory.md`: every piece of personal data the app holds, why, and for how long.
+- `.github/instructions/`: rules for privacy, secrets, test data and approved tools.
+- `.github/agents/`: one agent per phase, each with only the tools it needs.
+- `.github/prompts/`: reusable prompts (`/new-feature`, `/fix-bug`, `/synthetic-data`, `/review-diff`).
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `npm test` | Runs the tests |
+| `npm run scan` | Scans code and tests for mobile numbers and emails |
+| `npm run build` | Copies the app into `dist/` |
+| `npm start` | Serves the folder locally; open `/src/` |
+
+Pull requests also run the tests, a secret scan (gitleaks) and the personal data scan.
+
+## Feature ideas
+
+Waitlist, SMS reminders, QR check-in, shuttle sign-up, volunteer roster, photo gallery, attendance totals, AI summary of feedback, guest list export, delete my registration. Each one hides a privacy trap: find it in your spec before you build.

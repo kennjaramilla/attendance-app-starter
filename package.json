@@ -1,0 +1,12 @@
+{
+  "name": "attendance-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.js",
+    "scan": "node scripts/scan-pii.js",
+    "start": "npx --yes serve@14.2.4 ."
+  },
+  "devDependencies": {}
+}

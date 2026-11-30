@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Attendance App — Register</title>
+</head>
+<body>
+  <h1>Register for an event</h1>
+  <form id="register">
+    <label>Full name <input name="name" required></label>
+    <label>Mobile number <input name="mobile" required></label>
+    <label>Event
+      <select name="event">
+        <option value="evt-1">Youth Fellowship (Demo)</option>
+        <option value="evt-2">Family Day (Demo)</option>
+      </select>
+    </label>
+    <button>Register</button>
+  </form>
+  <p id="message" role="status"></p>
+  <script type="module" src="./register.js"></script>
+</body>
+</html>

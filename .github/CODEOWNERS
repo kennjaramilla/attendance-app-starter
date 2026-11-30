@@ -1,0 +1,9 @@
+# Who must approve changes to each path. GitHub blocks the merge until they approve.
+# After you copy this template, replace the placeholders with real GitHub usernames
+# and remove the leading "#".
+#
+# *                      @your-github-username
+# docs/constitution.md   @ministry-lead-username
+# docs/data-inventory.md @dpo-username
+# .github/               @ministry-lead-username
+# package.json           @ministry-lead-username
