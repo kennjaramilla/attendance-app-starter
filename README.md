@@ -8,7 +8,7 @@ All data in this repo is **synthetic**. Never add real member information.
 
 1. Click **Use this template** → **Create a new repository** to get your own copy.
 2. Open your copy in VS Code with GitHub Copilot (turn model training off in your Copilot settings).
-3. Run the tests: `npm test`
+3. Run the tests: `npm test`, then the app: `npm start` and open http://localhost:3000
 4. Pick a feature with your partner, and take it through the phases below.
 
 ## The phases, and who decides
@@ -25,7 +25,7 @@ All data in this repo is **synthetic**. Never add real member information.
 | Decide the merge | **Person: named reviewer** | the merge |
 | Record what happened | **Person** | `docs/audit-log.md` |
 
-Choose an agent from the Copilot Chat agent picker, or type a prompt such as `/new-feature`.
+In Copilot Chat, choose an agent from the agent picker (Spec Writer, Planner, Builder, Reviewer, Privacy & Security Checker), or type a prompt such as `/new-feature`. When an agent finishes, pick the next agent yourself and tell it which `specs/<id>/` folder to use.
 
 ## Where the rules live
 
@@ -42,7 +42,7 @@ Choose an agent from the Copilot Chat agent picker, or type a prompt such as `/n
 | `npm test` | Runs the tests |
 | `npm run scan` | Scans code and tests for mobile numbers and emails |
 | `npm run build` | Copies the app into `dist/` |
-| `npm start` | Serves the folder locally; open `/src/` |
+| `npm start` | Runs the app at http://localhost:3000 (no install needed) |
 
 Pull requests also run the tests, a secret scan (gitleaks) and the personal data scan.
 
