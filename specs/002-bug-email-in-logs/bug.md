@@ -9,7 +9,7 @@ The log shows a request id only.
 
 ## Actual
 The log line includes the full email address:
-  ERROR invalid entry for test.member01@example.com
+  ERROR invalid entry for test.participant01@example.com
 
 ## Privacy impact
 HIGH — personal data in logs breaks Article 5. Logs are kept longer

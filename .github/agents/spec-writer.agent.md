@@ -15,8 +15,8 @@ Turn a plain-language request into a written spec a person can approve.
    no field (Article 2).
 3. List the fields you decided NOT to collect.
 4. Privacy check: compare every field with docs/data-inventory.md.
-   - All fields already listed → write "DPO: not needed".
-   - Any new field → write "DPO: REQUIRED" and STOP (Article 8).
+   - All fields already listed → write "Privacy review: not needed".
+   - Any new field → write "Privacy review: REQUIRED" and STOP (Article 8).
 5. Write acceptance criteria someone can test.
 
 ## You may change

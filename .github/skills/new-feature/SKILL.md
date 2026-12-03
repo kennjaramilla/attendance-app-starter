@@ -1,6 +1,6 @@
 ---
 name: new-feature
-description: "Start a new Attendance App feature the safe way: interview the person one question at a time, then draft specs/<id>/spec.md with a privacy check. Use when someone wants to add a feature."
+description: "Start a new Registration App feature the safe way: interview the person one question at a time, then draft specs/<id>/spec.md with a privacy check. Use when someone wants to add a feature."
 argument-hint: "[what the feature should do]"
 ---
 # New feature

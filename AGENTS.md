@@ -1,5 +1,7 @@
 # AGENTS.md
 
+(Sample for training only. Not official MICT policy.)
+
 Read and follow docs/constitution.md before doing anything.
 
 Then read the rules for the area you are working in:

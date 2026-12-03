@@ -1,8 +1,10 @@
-# Attendance App (training starter)
+# Registration App (training starter)
 
-A small, **fictional** app for church event registration and attendance, set up for safe AI-assisted (agentic) development. It is the hands-on project for the training *AI-Assisted SDLC: Agentic Development with Privacy by Design*.
+A small, **fictional** event registration app (think: signing up for a convention workshop), set up for safe AI-assisted (agentic) development. It is the hands-on project for the training *AI-Assisted SDLC: Agentic Development with Privacy by Design*.
 
-All data in this repo is **synthetic**. Never add real member information.
+All data in this repo is **synthetic**. Never add real personal information.
+
+> **Sample only.** This is a fictional training project, not an MICT system. The rules, roles, constitution and processes in these files are examples written for the training. They are not official MICT policy and have not been formally approved.
 
 ## Start here
 
@@ -16,7 +18,7 @@ All data in this repo is **synthetic**. Never add real member information.
 | Step | Who | Output |
 | --- | --- | --- |
 | Write the spec | Spec Writer agent (`/new-feature`) | `specs/<id>/spec.md` |
-| New personal data? | **Person: DPO** (only if the spec adds a field) | sign-off in the spec |
+| New personal data? | **Person: privacy reviewer** (only if the spec adds a field) | sign-off in the spec |
 | Plan the build | Planner agent | `specs/<id>/plan.md` |
 | Approve the plan | **Person: project lead** | status line in the plan |
 | Build with fake data | Builder agent | code and tests |
@@ -48,4 +50,4 @@ Pull requests also run the tests, a secret scan (gitleaks) and the personal data
 
 ## Feature ideas
 
-Waitlist, SMS reminders, QR check-in, shuttle sign-up, volunteer roster, photo gallery, attendance totals, AI summary of feedback, guest list export, delete my registration. Each one hides a privacy trap: find it in your spec before you build.
+Waitlist, SMS reminders, QR ticket, shuttle sign-up, volunteer roster, photo gallery, registration totals, AI summary of feedback, guest list export, delete my registration. Each one hides a privacy trap: find it in your spec before you build.

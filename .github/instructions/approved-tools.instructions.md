@@ -3,7 +3,7 @@ applyTo: "package.json"
 ---
 # Approved tools rules
 
-- Packages, plugins and connectors come from MICT's approved list.
+- Packages, plugins and connectors come from the project's approved list.
 - Pin exact versions: 1.4.2, not ^1.4.2.
 - AI tools invent package names. Confirm a package really exists,
   is widely used and is maintained before suggesting it.

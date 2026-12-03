@@ -1,8 +1,8 @@
 # 001 — Event registration form
 
 ## Goal
-Let guests register for a church event so organizers know how many
-seats to prepare.
+Let guests register for an event (for example, a convention workshop)
+so organizers know how many seats to prepare.
 
 ## Users
 Guests (register), organizers (see the count and list).
@@ -10,13 +10,13 @@ Guests (register), organizers (see the count and list).
 ## Data we collect and why
 | Field         | Why we need it                   |
 |---------------|----------------------------------|
-| Full name     | Name badge and attendance list   |
+| Full name     | Name badge and participant list  |
 | Mobile number | Event-day updates by SMS         |
 | Event         | Seat count per event             |
 
 ## Data we will NOT collect
 - Birthday — no purpose for a one-day event (removed by the room)
-- Locale — not needed for seating (removed by the room)
+- Home city — not needed for seating (removed by the room)
 - Email — SMS is enough
 
 ## Acceptance criteria
@@ -28,7 +28,7 @@ Guests (register), organizers (see the count and list).
 
 ## Privacy check
 All three fields are already in docs/data-inventory.md.
-Linking a name to a church event is sensitive: the organizer list
-must never be shared by open link. Delete 30 days after the event.
+Treat the participant list as sensitive: the organizer list must
+never be shared by open link. Delete 30 days after the event.
 
-DPO: not needed (no new personal data).
+Privacy review: not needed (no new personal data).

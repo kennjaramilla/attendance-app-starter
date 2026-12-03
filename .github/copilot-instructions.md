@@ -1,4 +1,6 @@
-# Copilot instructions for the Attendance App
+# Copilot instructions for the Registration App
+
+(Sample for training only. Not official MICT policy.)
 
 1. Read and follow docs/constitution.md first. It overrides everything.
 2. Follow the matching file in .github/instructions/ for the area you edit.
